@@ -141,7 +141,7 @@ def main() -> None:
     print(f"Trying to validate input 'Hello': {numeric.validate('Hello')}")
     print("Test invalid ingestion of string 'foo' without prior validation:")
     try:
-        numeric.ingest("foo") # type: ignore
+        numeric.ingest("foo")  # type: ignore
     except ValueError as me:
         print(f"Got exception: {me}")
     print("Processing data: [1, 2, 3, 4, 5]")
